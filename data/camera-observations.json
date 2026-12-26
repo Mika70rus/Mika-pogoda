@@ -5,26 +5,26 @@
     "source": "Geocam / vtomske.ru",
     "status": "offline",
     "captured_at": null,
-    "checked_at": "2026-12-26T19:38:15.209253+00:00",
+    "checked_at": "2026-12-26T22:59:40.271928+00:00",
     "frames_captured": 0,
     "diagnostic": {
       "selected_transport": "https",
       "https": {
         "url": "https://cdn08.vtomske.ru/cam/cam3/cam3.m3u8",
         "host": "cdn08.vtomske.ru",
-        "http_status": 404,
-        "error": null,
-        "kind": "not_found"
+        "http_status": null,
+        "error": "curl: (28) Connection timed out after 15002 milliseconds",
+        "kind": "network_error"
       },
       "http": {
         "url": "http://cdn08.vtomske.ru/cam/cam3/cam3.m3u8",
         "host": "cdn08.vtomske.ru",
-        "http_status": 404,
-        "error": null,
-        "kind": "not_found"
+        "http_status": null,
+        "error": "curl: (28) Connection timed out after 15002 milliseconds",
+        "kind": "network_error"
       },
-      "ffmpeg_error": "not_found",
-      "ffmpeg_detail": "Both HTTP and HTTPS probes failed"
+      "ffmpeg_error": "network_error",
+      "ffmpeg_detail": "curl: (28) Connection timed out after 15002 milliseconds"
     }
   },
   {
@@ -33,7 +33,7 @@
     "source": "Geocam / vtomske.ru",
     "status": "offline",
     "captured_at": null,
-    "checked_at": "2026-12-26T19:38:15.209253+00:00",
+    "checked_at": "2026-12-26T22:59:40.271928+00:00",
     "frames_captured": 0,
     "diagnostic": {
       "selected_transport": "https",
@@ -61,26 +61,26 @@
     "source": "Geocam / vtomske.ru",
     "status": "offline",
     "captured_at": null,
-    "checked_at": "2026-12-26T19:38:15.209253+00:00",
+    "checked_at": "2026-12-26T22:59:40.271928+00:00",
     "frames_captured": 0,
     "diagnostic": {
       "selected_transport": "https",
       "https": {
         "url": "https://cdn08.vtomske.ru/hls/stream1.m3u8",
         "host": "cdn08.vtomske.ru",
-        "http_status": 404,
-        "error": null,
-        "kind": "not_found"
+        "http_status": null,
+        "error": "curl: (28) Connection timed out after 15002 milliseconds",
+        "kind": "network_error"
       },
       "http": {
         "url": "http://cdn08.vtomske.ru/hls/stream1.m3u8",
         "host": "cdn08.vtomske.ru",
-        "http_status": 404,
-        "error": null,
-        "kind": "not_found"
+        "http_status": null,
+        "error": "curl: (28) Connection timed out after 15002 milliseconds",
+        "kind": "network_error"
       },
-      "ffmpeg_error": "not_found",
-      "ffmpeg_detail": "Both HTTP and HTTPS probes failed"
+      "ffmpeg_error": "network_error",
+      "ffmpeg_detail": "curl: (28) Connection timed out after 15002 milliseconds"
     }
   },
   {
@@ -89,26 +89,26 @@
     "source": "Geocam / vtomske.ru",
     "status": "offline",
     "captured_at": null,
-    "checked_at": "2026-12-26T19:38:15.209253+00:00",
+    "checked_at": "2026-12-26T22:59:40.271928+00:00",
     "frames_captured": 0,
     "diagnostic": {
       "selected_transport": "https",
       "https": {
         "url": "https://cdn08.vtomske.ru/hls/stream6.m3u8",
         "host": "cdn08.vtomske.ru",
-        "http_status": 404,
-        "error": null,
-        "kind": "not_found"
+        "http_status": null,
+        "error": "curl: (28) Connection timed out after 15002 milliseconds",
+        "kind": "network_error"
       },
       "http": {
         "url": "http://cdn08.vtomske.ru/hls/stream6.m3u8",
         "host": "cdn08.vtomske.ru",
-        "http_status": 404,
-        "error": null,
-        "kind": "not_found"
+        "http_status": null,
+        "error": "curl: (28) Connection timed out after 15002 milliseconds",
+        "kind": "network_error"
       },
-      "ffmpeg_error": "not_found",
-      "ffmpeg_detail": "Both HTTP and HTTPS probes failed"
+      "ffmpeg_error": "network_error",
+      "ffmpeg_detail": "curl: (28) Connection timed out after 15002 milliseconds"
     }
   },
   {
@@ -117,26 +117,26 @@
     "source": "Geocam / vtomske.ru",
     "status": "offline",
     "captured_at": null,
-    "checked_at": "2026-12-26T19:38:15.209253+00:00",
+    "checked_at": "2026-12-26T22:59:40.271928+00:00",
     "frames_captured": 0,
     "diagnostic": {
       "selected_transport": "https",
       "https": {
         "url": "https://cdn08.vtomske.ru/hls/stream9.m3u8",
         "host": "cdn08.vtomske.ru",
-        "http_status": 404,
-        "error": null,
-        "kind": "not_found"
+        "http_status": null,
+        "error": "curl: (28) Connection timed out after 15002 milliseconds",
+        "kind": "network_error"
       },
       "http": {
         "url": "http://cdn08.vtomske.ru/hls/stream9.m3u8",
         "host": "cdn08.vtomske.ru",
-        "http_status": 404,
-        "error": null,
-        "kind": "not_found"
+        "http_status": null,
+        "error": "curl: (28) Connection timed out after 15002 milliseconds",
+        "kind": "network_error"
       },
-      "ffmpeg_error": "not_found",
-      "ffmpeg_detail": "Both HTTP and HTTPS probes failed"
+      "ffmpeg_error": "network_error",
+      "ffmpeg_detail": "curl: (28) Connection timed out after 15002 milliseconds"
     }
   },
   {
@@ -145,26 +145,26 @@
     "source": "Geocam / vtomske.ru",
     "status": "offline",
     "captured_at": null,
-    "checked_at": "2026-12-26T19:38:15.209253+00:00",
+    "checked_at": "2026-12-26T22:59:40.271928+00:00",
     "frames_captured": 0,
     "diagnostic": {
       "selected_transport": "https",
       "https": {
         "url": "https://cdn08.vtomske.ru/hls/stream2.m3u8",
         "host": "cdn08.vtomske.ru",
-        "http_status": 404,
-        "error": null,
-        "kind": "not_found"
+        "http_status": null,
+        "error": "curl: (28) Connection timed out after 15002 milliseconds",
+        "kind": "network_error"
       },
       "http": {
         "url": "http://cdn08.vtomske.ru/hls/stream2.m3u8",
         "host": "cdn08.vtomske.ru",
-        "http_status": 404,
-        "error": null,
-        "kind": "not_found"
+        "http_status": null,
+        "error": "curl: (28) Connection timed out after 15002 milliseconds",
+        "kind": "network_error"
       },
-      "ffmpeg_error": "not_found",
-      "ffmpeg_detail": "Both HTTP and HTTPS probes failed"
+      "ffmpeg_error": "network_error",
+      "ffmpeg_detail": "curl: (28) Connection timed out after 15002 milliseconds"
     }
   },
   {
@@ -173,26 +173,26 @@
     "source": "Geocam / vtomske.ru",
     "status": "offline",
     "captured_at": null,
-    "checked_at": "2026-12-26T19:38:15.209253+00:00",
+    "checked_at": "2026-12-26T22:59:40.271928+00:00",
     "frames_captured": 0,
     "diagnostic": {
       "selected_transport": "https",
       "https": {
         "url": "https://cdn08.vtomske.ru/hls/stream8.m3u8",
         "host": "cdn08.vtomske.ru",
-        "http_status": 404,
-        "error": null,
-        "kind": "not_found"
+        "http_status": null,
+        "error": "curl: (28) Connection timed out after 15003 milliseconds",
+        "kind": "network_error"
       },
       "http": {
         "url": "http://cdn08.vtomske.ru/hls/stream8.m3u8",
         "host": "cdn08.vtomske.ru",
-        "http_status": 404,
-        "error": null,
-        "kind": "not_found"
+        "http_status": null,
+        "error": "curl: (28) Connection timed out after 15002 milliseconds",
+        "kind": "network_error"
       },
-      "ffmpeg_error": "not_found",
-      "ffmpeg_detail": "Both HTTP and HTTPS probes failed"
+      "ffmpeg_error": "network_error",
+      "ffmpeg_detail": "curl: (28) Connection timed out after 15003 milliseconds"
     }
   },
   {
@@ -201,7 +201,7 @@
     "source": "Geocam / vtomske.ru",
     "status": "offline",
     "captured_at": null,
-    "checked_at": "2026-12-26T19:38:15.209253+00:00",
+    "checked_at": "2026-12-26T22:59:40.271928+00:00",
     "frames_captured": 0,
     "diagnostic": {
       "selected_transport": "https",

@@ -3,15 +3,20 @@
   "name": "Томск · Богашёво",
   "source": "NOAA/NWS Aviation Weather Center · METAR",
   "status": "ok",
-  "observed_at": "2026-12-29T17:30:00.000Z",
-  "temp_c": -22.0,
-  "dewpoint_c": -25.0,
-  "wind_dir_deg": 90,
+  "observed_at": "2026-12-29T22:30:00.000Z",
+  "temp_c": -18.0,
+  "dewpoint_c": -20.0,
+  "wind_dir_deg": 170,
   "wind_speed_kt": 2.0,
   "wind_gust_kt": null,
-  "visibility_mi": "6+",
-  "pressure_hpa": 1040.0,
-  "weather": "",
-  "clouds": [],
-  "raw": "METAR UNTT 291730Z 09001MPS CAVOK M22/M25 Q1040 NOSIG RMK QFE764/1019"
+  "visibility_mi": 0.12,
+  "pressure_hpa": 1042.0,
+  "weather": "FZFG",
+  "clouds": [
+    {
+      "cover": "OVC",
+      "base": 100
+    }
+  ],
+  "raw": "METAR UNTT 292230Z 17001MPS 0200 R21/0700U FZFG OVC001 M18/M20 Q1042 R21/590130 NOSIG RMK QBB050 QFE766/1021"
 }
